@@ -1,5 +1,7 @@
 # agents
 
+> Maintenance note: This repository is a preserved public snapshot. Taylor maintains the canonical, consolidated agent guidance separately; existing public procedures and links remain available here. Updates to the canonical guidance are not automatically mirrored here.
+
 Reusable agent prompts and review procedures.
 
 The goal of this repository is to preserve hard-won checks and operating rules so recurring tasks do not depend on an agent remembering prior failures or inheriting the reasoning of the agent that produced the work.
