@@ -1,6 +1,6 @@
 # agents
 
-> Maintenance note: This repository is a preserved public snapshot. Taylor maintains the canonical, consolidated agent guidance separately; existing public procedures and links remain available here. Updates to the canonical guidance are not automatically mirrored here.
+> **Historical archive only.** This public repository is not the active global agent handbook or a maintained skill registry. Its existing public procedures are preserved for reference and compatibility. Authorized agents should discover current guidance through their private shared bootstrap; do not add new private operational knowledge here.
 
 Reusable agent prompts and review procedures.
 
@@ -24,6 +24,6 @@ Known historical failure modes are kept as mandatory regression checks inside th
 
 See [`prediction_delivery/blind_model_delivery_auditor.md`](prediction_delivery/blind_model_delivery_auditor.md).
 
-## Convention
+## Archive policy
 
-Organize reusable procedures by task/domain, then give each prompt or procedure a descriptive filename. Durable lessons from failures should be added to the relevant procedure as explicit regression checks, not left only in issue history or project-specific notes.
+Do not use this public archive to maintain new shared agent rules. The preserved procedure remains available at its original path.
